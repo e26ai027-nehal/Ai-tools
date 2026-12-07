@@ -1,0 +1,16 @@
+Act as a mathematics teacher and data analyst. Calculate the total runs, average runs, and highest runs from the following cricket match scores:
+
+* Match 3 – 106 runs
+* Match 6 – 94 runs
+* Match 2 – 33 runs
+* Match 4 – 16 runs
+
+Requirements:
+
+1. Calculate the total runs scored in all four matches.
+2. Calculate the average runs per match.
+3. Identify the highest individual score and the match in which it was scored.
+4. Display all match scores in a neat table with columns for Match Number and Runs Scored.
+5. Show the total, average, and highest score clearly below the table.
+6. Show the calculation steps for each result.
+7. Use simple language and ensure all calculations are accurate.
