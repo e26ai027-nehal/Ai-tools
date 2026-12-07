@@ -1,0 +1,14 @@
+Act as an experienced Java programming instructor. Write a simple Java program to calculate Simple Interest using three inputs: Principal (P), Rate of Interest (R), and Time (T).
+
+Requirements:
+
+1. Use the Scanner class to get input from the user.
+2. Ask the user to enter the principal amount, rate of interest, and time.
+3. Calculate simple interest using the formula: SI = (P × R × T) / 100.
+4. Display the calculated simple interest clearly.
+5. Include a suitable class name and the main() method.
+6. Add a meaningful comment on every line of code explaining what that line does.
+7. Use simple, beginner-friendly Java syntax.
+8. Ensure the program is properly formatted, compiles, and runs without errors.
+
+Finally, provide the complete Java source code and a sample output.
